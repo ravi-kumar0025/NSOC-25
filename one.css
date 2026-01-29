@@ -1,0 +1,374 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+#one{
+    width:100%;
+    height:40px;
+    display: flex;
+     justify-content:end;
+    background-size: cover;
+    border:2px solid white;
+    background-color: #98D8EF;
+    position:fixed;
+    z-index: 1;
+    background-image: url("https://th.bing.com/th/id/OIP.RTOEFeNduiCckJHzk_TmrgAAAA?pid=ImgDet&w=201&h=153&c=7&dpr=1.1&cb=idpwebpc2");
+}
+.navBarli{
+    background-color: #EAE2C6;
+    border:1px solid black;
+    border-radius: 3px;
+    margin:5px 5px 0px 50px;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    height:60%;
+    align-items: end;
+    text-decoration: none;
+    transition:all 0.75s;
+    width:max-content;
+}
+a{
+    color:black;
+}
+li{
+    text-decoration: none;
+    text-align: center;
+}
+
+#navBardiv{
+    background-color:#84e8e5;
+}
+.navBarli:hover{
+    box-shadow: 3px 3px  rgb(245, 239, 239);
+    transform: translateX(2px);
+    transform: translateY(2px);
+    scale:(1.1)
+}
+/* #li1{
+    width:45px;
+}
+#li2{
+    width:75px;
+}
+#li3{
+    width:75px;
+}
+#li4{
+    width:60px;
+} */
+#hc{
+    background-image:url("https://static.vecteezy.com/system/resources/previews/001/966/689/non_2x/abstract-futuristic-background-technology-sci-fi-concept-vector.jpg");
+    background-size: cover;
+
+    background-size: 1200px;
+    height:560px;
+    background-position-x: right ;
+    text-align: center;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+}
+#vc{
+    border:2px solid rosybrown
+}
+#cas{
+    border:2px solid black;
+}
+#footer{
+    border:2px solid black;
+}
+#hch1{
+    text-align:center;
+    color:red;
+    text-shadow: 1px 1px 2px rgb(233, 217, 217);
+    border:2px solid rgb(232, 224, 224);
+    box-shadow: 6px 6px 6px rgb(0, 0, 0),inset 5px 5px 10px rgb(0, 0, 0);;
+    background-color: rgb(255, 253, 253);
+    text-shadow: 1px 1px black;
+    position: relative;
+    top:40px;
+    margin:15px;
+    transition: all 2s;
+
+}
+#hch1:hover{
+    font-size:25px;
+    background-image: url("https://th.bing.com/th/id/OIP.SOSwqtAuxwa70s1tf0kIEwHaEK?w=359&h=180&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3");
+    background-size: cover;
+    border:2px solid white;
+    text-shadow:0.5px 0.5px white;
+}
+
+#hcp{
+    font-size:20px;
+    font-style:italic;
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: rgb(242, 235, 235);
+    color:orangered;
+    transition:all 2s;
+    border:2px solid black;
+    display: flex;
+    width:75%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    text-shadow: 1px 1px black;
+}
+#hcp:hover{
+    font-size:21px;
+    background-image: url("https://th.bing.com/th/id/OIP.SOSwqtAuxwa70s1tf0kIEwHaEK?w=359&h=180&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3");
+    background-size: cover;
+    border:2px solid white;
+    text-shadow:0.5px 0.5px white;
+}
+.hcbutton{
+    background-color: rgb(47, 50, 216);
+    border:2px solid rgb(235, 231, 231);
+    border-radius:5px;
+    font-size:15px;
+    color:rgb(77, 248, 10);
+    transition: all 1s;
+}
+.hcbutton:hover{
+    transform: translateX(10px);
+}
+#hcb1{
+    width:120px;
+    margin-top:200px;
+    height:30px;
+    box-shadow: 3px 3px 5px black;
+    box-shadow: inset 6px 6px 10px black;
+}
+
+#hcb2{
+    margin-bottom: 50px;
+    width:100px;
+    box-shadow: inset 6px 6px 10px black;
+}
+
+/* about section */
+#ac{
+    width:100%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    color: white;
+    border:10px;
+    border-style:double;
+    border-color:white;
+    background-image: url("https://static.vecteezy.com/system/resources/previews/013/380/879/non_2x/digital-innovation-concept-for-your-design-abstract-technology-background-vector.jpg");
+    background-size:contain;
+}
+/* https://th.bing.com/th/id/OIP.3MAmgo9zKjiFm1-uMhozJgHaE7?pid=ImgDet&w=201&h=134&c=7&dpr=1.1&cb=idpwebpc2 */
+.acp{
+    width:40%;
+    border:2px solid white;
+    margin:10px;
+    box-shadow:inset  6px 6px 12.5px white,6px 6px 8px white;
+    padding: 8px;
+    background-image: url("https://www.shutterstock.com/image-vector/smart-digital-futuristic-backgrounddigital-hitech-260nw-2051824874.jpg");
+    transition: all 1s ease-in-out 0s;
+    display:flex;
+    flex-wrap: wrap;
+}
+.acp:hover{
+    border-radius:20px;
+    color:white;
+    transform: translateX(2.5rem);
+    background-color: #85A947;
+}
+.acpr{
+    /* align-self:center; */
+    position:relative;
+    left:57.5%;
+}
+#ach3{
+    background-color: #fff;
+    color:black;
+    box-shadow: 5px 5px 5px white;
+    margin-right:480px;
+    width:fit-content;
+    transition: all 2s;
+    border:2px solid black;
+}
+#ach3:hover{
+    box-shadow: 5px 5px 0px white;
+    transform: scale(1.1);
+}
+.acprp{
+    transition: all 2s;
+}
+.acprp:hover{
+    border-radius:20px;
+    color:white;
+    transform: translateX(-1.5rem);
+}
+
+/* VIRTUES SECTION */
+.vsd{
+    border:2px solid black;
+    width:25%;
+    display: inline-block;
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    box-shadow: 5px 5px 10px black;
+    background-color: #fff;
+    padding: 1rem;
+    font-weight: bold;
+    font-size:15px;
+    overflow: scroll;
+    height:450px;
+    background-image: url(" https://www.shutterstock.com/image-vector/smart-digital-futuristic-backgrounddigital-hitech-260nw-2051824874.jpg");
+    background-size: 1200px;
+    transition-property: all;
+    transition-duration: 1s;
+    color:white;
+}
+.vsd:hover{
+    background-color: #eed6b2;
+    transform: translateX(5px);
+    transform: translateY(5px);
+    box-shadow: 10px 10px  rgb(245, 245, 245);
+    border:4px solid rgb(255, 255, 255);
+}
+#vsh2{
+    width:10rem;
+    display: inline-block;
+    border:5px solid rgb(54, 30, 30);
+    animation-name: dis;
+    color:rgb(255, 255, 255);
+    margin:10px;
+    box-shadow: inset 5px 5px 15px red;
+    margin-left:50px;
+    margin-left:42.5px;
+    position:relative;
+    animation-name:example;
+    animation-iteration-count: infinite;
+    animation-duration: 10s;
+    animation-timing-function: ease-in-out;
+}
+@keyframes example {
+    0%{margin-left:0;}
+    50%{margin-left:50%}
+    100%{margin-left:0px}
+}
+#vs{    
+    height:540px;
+    background-image: url("https://as2.ftcdn.net/v2/jpg/05/21/92/59/1000_F_521925944_KWS6JLyplpUgCoqEY6r4xn5Jhm9nUC2c.jpg");
+    background-size: auto;
+}
+#vsd1{
+    display: flex;
+    flex-direction: row;
+    gap:20px;
+    justify-content: space-around;
+    margin-top:10px;
+}
+#vsh3{
+    border:2px solid red;
+    width:85px;
+    text-align: center;
+    box-shadow: inset 4px 4px 15px red;;
+}
+#vsh4{
+    border:2px solid black;
+    box-shadow: inset 1px 1px 15px red;
+}
+.vsb{
+    background-color: aqua;
+    border-radius:10px;
+    transition: all 0.75s;
+}
+.vsb:hover{
+    transform: translateX(5px);
+    transform: translateY(5px);
+    background-color: rgb(153, 156, 236);
+    box-shadow: 4px 4px rgb(241, 238, 238);
+}
+
+
+
+/*  CALL TO ACTION SECTION */
+#cas{
+    border:2px solid rgb(255, 254, 254);
+    display: flex;
+    width:100%;
+    flex-direction: column;
+    flex-wrap:wrap;
+    gap:10px;
+    font-size:20px;
+    font-weight: bold;
+    text-shadow: 0.5px 0.5px rgb(207, 73, 73);
+    background-image: url("https://static.vecteezy.com/system/resources/previews/002/202/047/original/blue-high-tech-futuristic-cyberspace-technology-background-free-vector.jpg");
+    background-size: contain;
+}
+#cash2{
+    border:2px solid rgb(0, 0, 0);
+    margin-top:5px;
+    width:fit-content;
+    border-radius: 5px;
+    background-color: #fff;
+    animation-name:example2;
+    position:relative;
+    animation-iteration-count: infinite;
+    animation-duration: 6s;
+    animation-timing-function: ease-in-out;
+    animation-direction: alternate;
+}
+@keyframes example2 {
+    from{left:0px;}
+        to{left:50%;}
+}
+#casp{
+    border:2px solid red;
+    background-color: #fff;
+    width:30%;
+    margin:10px;
+    padding:5px;
+    background-image: url('https://th.bing.com/th/id/OIP.Xq34T-Ou3dIFg7MMSc4S9gHaEJ?r=0&w=626&h=351&rs=1&pid=ImgDetMain&cb=idpwebpc2');
+    color:white;
+    box-shadow: 7px 7px rgb(255, 255, 255),inset 12.5px 12.5px 25px black;
+}
+#casul{
+    width:50%;
+    position:relative;
+    background-image: url('https://th.bing.com/th/id/OIP.Xq34T-Ou3dIFg7MMSc4S9gHaEJ?r=0&w=626&h=351&rs=1&pid=ImgDetMain&cb=idpwebpc2');
+    align-self: flex-end;
+    position:relative;
+    text-align: left;
+    border:2px solid green;
+    color:white;
+    margin:10px;
+    background-color: #fff;
+    box-shadow: 5px 5px rgb(255, 255, 255),inset 12.5px 12.5px 25px black;
+}
+.casb{
+    width:10%;
+    background-image: url("https://th.bing.com/th/id/OIP.CKdMy_Ug785J6ReNmsaTUQHaDe?w=292&h=164&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3");
+    color:white;
+    align-self:center;
+    border-radius: 5px;
+    margin:5px;
+    border:3px solid white;
+}
+
+/* FOOTER */
+#footer{
+    width:100%;
+    height:100px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    padding:5px;
+    background-image: url("https://wallpaperaccess.com/full/210888.jpg");
+    color:white;
+    background-size: auto;
+}
